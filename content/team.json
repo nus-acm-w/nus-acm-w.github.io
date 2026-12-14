@@ -34,15 +34,23 @@
   {
     "id": "spanddhanasara",
     "name": "Spanddhana Sara",
-    "title": "Marketing Chair",
+    "title": "Marketing Co-Chair",
     "summary": "PhD student in Computer Science",
     "photo": "assets/images/members/spanddhanasara.png",
     "category": "Executive Committee"
   },
   {
+    "id": "anshikapaliwal",
+    "name": "Anshika Paliwal",
+    "title": "Marketing Co-Chair",
+    "summary": "Undergraduate student in Computing",
+    "photo": "assets/images/members/AnshikaPaliwal.jpg",
+    "category": "Executive Committee"
+  },
+  {
     "id": "meenambikachandirakumar",
     "name": "Meenambika Chandirakumar",
-    "title": "Co-Events Chair",
+    "title": "Events Co-Chair",
     "summary": "PhD student in Computer Science",
     "photo": "assets/images/members/meenambikachandirakumar.jpg",
     "category": "Executive Committee"
@@ -50,18 +58,26 @@
   {
     "id": "sanjaniwickramasinghe",
     "name": "Sanjani Wickramasinghe",
-    "title": "Co-Events Chair",
+    "title": "Events Co-Chair",
     "summary": "PhD student in Computer Science",
     "photo": "assets/images/members/sanjaniwickramasinghe.jpeg",
     "category": "Executive Committee"
   },
   {
+    "id": "rajasibarapatre",
+    "name": "Rajasi Barapatre",
+    "title": "Technical Co-Chair",
+    "summary": "Masters student in Artificial Intelligence",
+    "photo": "assets/images/members/RajasiBarapatre.jpg",
+    "category": "Executive Committee"
+  },
+  {
     "id": "ketakiparanjape",
     "name": "Ketaki Paranjape",
-    "title": "Core Member",
-    "summary": "Masters student in Computing",
+    "title": "Technical Co-Chair",
+    "summary": "Masters student in Artificial Intelligence",
     "photo": "assets/images/members/KetakiParanjape.jpg",
-    "category": "Core Members"
+    "category": "Executive Committee"
   },
   {
     "id": "mansiwadhwa",
@@ -69,14 +85,6 @@
     "title": "Core Member",
     "summary": "Masters student in Computing",
     "photo": "assets/images/members/Mansiwadhwa.jpeg",
-    "category": "Core Members"
-  },
-  {
-    "id": "rajasibarapatre",
-    "name": "Rajasi Barapatre",
-    "title": "Core Member",
-    "summary": "Masters student in Computing",
-    "photo": "assets/images/members/RajasiBarapatre.jpg",
     "category": "Core Members"
   }
 ]
